@@ -1,6 +1,7 @@
 # MAD · 众神派对助手
 
 适用于 Windows 10 / 11 x64 的非官方《众神派对》国服日常任务助手，目前处于 Beta 测试阶段。
+尽量收起各种悬浮窗，会影响MAD画面识别
 
 [下载 Windows 发行包](https://github.com/Ryouta-Z/MAD-Release/releases)
 
